@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: Homarr 的 TOS 认证网关、访问审计与 webhook 事件入口；把看板/应用/集成/用户/系统事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: Homarr 的 TOS 认证网关、访问审计与 webhook 事件入口；把看板/应用/集成/用户/系统事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: Homarr 的 TOS 认证网关、访问审计与 webhook 事件入口；把看板/应用/集成/用户/系统事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: Homarr 的 TOS 认证网关、访问审计与 webhook 事件入口；把看板/应用/集成/用户/系统事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Homarr Dashboard Hub"
+auth = "Awa"
+descript = "Homarr Dashboard Hub: TOS-authenticated gateway, access audit and webhook event bridge for Homarr. Normalizes board, app, integration, user and system events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homarr-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
