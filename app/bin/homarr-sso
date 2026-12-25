@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/local/homarr-sso/bin/gateway_server.py --app homarr-sso --adapter homarr
