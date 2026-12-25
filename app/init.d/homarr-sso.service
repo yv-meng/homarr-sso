@@ -1,0 +1,22 @@
+[Unit]
+Description=Homarr Dashboard Hub
+After=network.target
+
+[Service]
+Type=simple
+User=homarr-sso
+Group=homarr-sso
+ExecStart=/usr/local/homarr-sso/bin/homarr-sso
+Environment=DATA_DIR=/usr/local/homarr-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/homarr-sso/data /usr/local/homarr-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
